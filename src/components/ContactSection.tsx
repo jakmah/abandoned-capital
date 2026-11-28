@@ -47,6 +47,17 @@ export default function ContactSection() {
 
             <div>
               <h3 className="text-gold text-xs tracking-[0.4em] uppercase mb-3">
+                Telephone
+              </h3>
+              <p className="text-white/50 text-sm">
+                <a href="tel:+13455173513" className="hover:text-gold transition-colors">
+                  +1 345 517 3513
+                </a>
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-gold text-xs tracking-[0.4em] uppercase mb-3">
                 CEO Direct
               </h3>
               <p className="text-white/50 text-sm">
