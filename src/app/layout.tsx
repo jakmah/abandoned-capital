@@ -21,7 +21,6 @@ export const metadata: Metadata = {
     "principal trading",
     "Cayman Islands",
     "Abandoned Capital",
-    "quantitative trading",
   ],
 };
 

@@ -1,4 +1,5 @@
 "use client";
+import ContactForm from "./ContactForm";
 
 export default function ContactSection() {
   return (
@@ -60,57 +61,7 @@ export default function ContactSection() {
           </div>
 
           {/* Contact form */}
-          <form
-            className="space-y-6"
-            onSubmit={(e) => e.preventDefault()}
-          >
-            <div>
-              <label className="block text-xs tracking-widest uppercase text-white/30 mb-2">
-                Name
-              </label>
-              <input
-                type="text"
-                className="w-full bg-transparent border-b border-white/10 focus:border-gold/50 text-white/70 py-3 text-sm outline-none transition-colors"
-                placeholder="Your full name"
-              />
-            </div>
-            <div>
-              <label className="block text-xs tracking-widest uppercase text-white/30 mb-2">
-                Email
-              </label>
-              <input
-                type="email"
-                className="w-full bg-transparent border-b border-white/10 focus:border-gold/50 text-white/70 py-3 text-sm outline-none transition-colors"
-                placeholder="your@email.com"
-              />
-            </div>
-            <div>
-              <label className="block text-xs tracking-widest uppercase text-white/30 mb-2">
-                Subject
-              </label>
-              <input
-                type="text"
-                className="w-full bg-transparent border-b border-white/10 focus:border-gold/50 text-white/70 py-3 text-sm outline-none transition-colors"
-                placeholder="Inquiry subject"
-              />
-            </div>
-            <div>
-              <label className="block text-xs tracking-widest uppercase text-white/30 mb-2">
-                Message
-              </label>
-              <textarea
-                rows={4}
-                className="w-full bg-transparent border-b border-white/10 focus:border-gold/50 text-white/70 py-3 text-sm outline-none transition-colors resize-none"
-                placeholder="Your message..."
-              />
-            </div>
-            <button
-              type="submit"
-              className="mt-4 px-10 py-3 border border-gold/30 text-gold text-xs tracking-[0.3em] uppercase hover:bg-gold/10 transition-all duration-300"
-            >
-              Send Message
-            </button>
-          </form>
+          <ContactForm />
         </div>
       </div>
     </section>

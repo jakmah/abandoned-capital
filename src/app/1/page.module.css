@@ -1,0 +1,325 @@
+/* Variant 1 — Night coast */
+.root {
+  --navy: #0b1120;
+  --navy-2: #101a30;
+  --gold: #b8976a;
+  --gold-l: #d4bc96;
+  --bone: #e8e6e1;
+  --dim: rgba(232, 230, 225, 0.66);
+  --line: rgba(232, 230, 225, 0.16);
+  flex: 1;
+  width: 100%;
+  background: var(--navy);
+  color: var(--bone);
+  font-family: var(--f-text), system-ui, sans-serif;
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+.root :focus-visible {
+  outline: 2px solid var(--gold-l);
+  outline-offset: 3px;
+}
+.wrap {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-left: clamp(20px, 5vw, 64px);
+  padding-right: clamp(20px, 5vw, 64px);
+}
+
+/* ---------- hero ---------- */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: var(--navy);
+}
+.video {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 50%;
+  filter: grayscale(0.55) contrast(1.18) brightness(1.02);
+}
+/* navy multiply turns the daylight footage into a dusk plate */
+.tint {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: #2b4a82;
+  mix-blend-mode: multiply;
+}
+.shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(11, 17, 32, 0.7) 0%, rgba(11, 17, 32, 0) 24%),
+    linear-gradient(90deg, rgba(11, 17, 32, 0.72) 0%, rgba(11, 17, 32, 0.25) 55%, rgba(11, 17, 32, 0) 100%),
+    linear-gradient(180deg, rgba(11, 17, 32, 0) 42%, rgba(11, 17, 32, 0.86) 84%, #0b1120 100%),
+    radial-gradient(120% 90% at 70% 40%, rgba(11, 17, 32, 0) 40%, rgba(11, 17, 32, 0.5) 100%);
+}
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 26px;
+  padding-bottom: 26px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--f-display), Georgia, serif;
+  font-size: 1.28rem;
+  letter-spacing: 0.01em;
+  color: #fff;
+}
+.nav {
+  display: flex;
+  gap: clamp(18px, 3vw, 36px);
+  font-size: 0.95rem;
+  color: var(--dim);
+}
+.nav a {
+  padding: 6px 0;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.nav a:hover {
+  color: #fff;
+  border-color: var(--gold);
+}
+.heroBody {
+  margin-top: auto;
+  padding-top: 80px;
+  padding-bottom: clamp(28px, 4vw, 44px);
+}
+.place {
+  color: var(--gold-l);
+  font-size: 0.98rem;
+  margin-bottom: 18px;
+}
+.h1 {
+  font-family: var(--f-display), Georgia, serif;
+  font-size: clamp(2.7rem, 1rem + 6.4vw, 6.6rem);
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: #fff;
+  max-width: 11em;
+  text-wrap: balance;
+}
+.lede {
+  margin-top: clamp(20px, 2.6vw, 32px);
+  max-width: 35em;
+  font-size: clamp(1.05rem, 0.95rem + 0.45vw, 1.28rem);
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.86);
+}
+.facts {
+  margin-top: clamp(32px, 5vw, 64px);
+  border-top: 1px solid rgba(212, 188, 150, 0.5);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: clamp(12px, 3vw, 40px);
+}
+.facts div {
+  padding-top: 16px;
+}
+.facts dt {
+  font-size: 0.86rem;
+  color: var(--dim);
+}
+.facts dd {
+  font-family: var(--f-display), Georgia, serif;
+  font-size: clamp(1.1rem, 0.9rem + 1vw, 1.7rem);
+  line-height: 1.25;
+  color: #fff;
+}
+
+/* ---------- sections ---------- */
+.firm {
+  padding: clamp(56px, 8vw, 112px) 0;
+}
+.contact {
+  padding: clamp(56px, 8vw, 104px) 0;
+  background: var(--navy-2);
+  border-top: 1px solid var(--line);
+}
+.split {
+  display: grid;
+  gap: 40px;
+}
+.h2 {
+  font-family: var(--f-display), Georgia, serif;
+  font-size: clamp(1.9rem, 1.3rem + 2.2vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: #fff;
+  max-width: 12em;
+  text-wrap: balance;
+}
+.lead {
+  margin-top: 24px;
+  font-size: 1.16rem;
+  line-height: 1.55;
+  max-width: 30em;
+}
+.body {
+  margin-top: 14px;
+  color: var(--dim);
+  max-width: 32em;
+}
+.pillars {
+  border-bottom: 1px solid var(--line);
+}
+.pillars div {
+  display: grid;
+  gap: 6px 32px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+.pillars dt {
+  font-family: var(--f-display), Georgia, serif;
+  font-size: 1.3rem;
+  line-height: 1.25;
+  color: var(--gold-l);
+}
+.pillars dd {
+  color: rgba(232, 230, 225, 0.82);
+}
+.details {
+  margin-top: 28px;
+  display: grid;
+  gap: 24px;
+}
+.details dt {
+  font-size: 0.86rem;
+  color: var(--gold-l);
+  margin-bottom: 4px;
+}
+.details dd {
+  color: rgba(232, 230, 225, 0.88);
+  line-height: 1.55;
+}
+.details a {
+  border-bottom: 1px solid rgba(212, 188, 150, 0.5);
+}
+.details a:hover {
+  color: #fff;
+  border-color: var(--gold-l);
+}
+.formPanel {
+  background: var(--navy);
+  border: 1px solid var(--line);
+  padding: clamp(22px, 3.4vw, 40px);
+}
+.form {
+  display: grid;
+  gap: 22px;
+}
+.label {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--dim);
+  margin-bottom: 4px;
+}
+.input {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(232, 230, 225, 0.28);
+  border-radius: 0;
+  padding: 9px 0;
+  color: #fff;
+  font-size: 1rem;
+}
+.input::placeholder {
+  color: rgba(232, 230, 225, 0.34);
+}
+.input:focus {
+  outline: none;
+  border-bottom-color: var(--gold-l);
+}
+.button {
+  justify-self: start;
+  padding: 13px 30px;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.button:hover {
+  background: var(--gold-l);
+}
+.button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* ---------- footer ---------- */
+.footer {
+  border-top: 1px solid var(--line);
+  padding: 36px 0 40px;
+  font-size: 0.86rem;
+  color: rgba(232, 230, 225, 0.6);
+}
+.footRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 32px;
+}
+.footBrand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--bone);
+}
+.disclaimer {
+  margin-top: 22px;
+  max-width: 62em;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+.copy {
+  margin-top: 12px;
+  font-size: 0.8rem;
+}
+
+@media (min-width: 720px) {
+  .pillars div {
+    grid-template-columns: 5fr 8fr;
+    align-items: baseline;
+  }
+}
+@media (min-width: 960px) {
+  .split {
+    grid-template-columns: 5fr 7fr;
+    column-gap: clamp(48px, 6vw, 96px);
+    align-items: start;
+  }
+}
+@media (max-width: 520px) {
+  .brand span {
+    font-size: 1.1rem;
+  }
+  .nav a:first-child {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .root * {
+    transition: none !important;
+  }
+}
