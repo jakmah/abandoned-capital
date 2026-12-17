@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Abandoned Capital LLC | Proprietary Principal Trading",
+  title: "Abandoned Capital L.L.C | Proprietary Principal Trading",
   description:
-    "Abandoned Capital LLC is a proprietary principal trading company based in George Town, Cayman Islands, deploying systematic and discretionary strategies across global markets.",
+    "Abandoned Capital L.L.C is a proprietary principal trading company registered in the Cayman Islands, trading listed securities, listed options and listed commodity instruments solely for its own account.",
   keywords: [
     "proprietary trading",
     "principal trading",

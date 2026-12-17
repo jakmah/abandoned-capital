@@ -15,16 +15,14 @@ export default function AboutSection() {
         <div className="grid md:grid-cols-2 gap-16 items-start">
           <div>
             <p className="text-white/50 leading-relaxed text-lg font-light">
-              Abandoned Capital LLC is a proprietary principal trading company
-              incorporated in the Cayman Islands. We deploy our own capital
-              across global markets, employing systematic and discretionary
-              strategies to generate superior risk-adjusted returns.
+              Abandoned Capital L.L.C is a proprietary principal trading company
+              registered in the Cayman Islands. We trade listed securities,
+              listed options and listed commodity instruments solely for our
+              own account.
             </p>
             <p className="text-white/40 leading-relaxed mt-6">
-              Founded with a mandate to operate at the intersection of
-              quantitative research and market intuition, we maintain a
-              disciplined approach to capital allocation, risk management, and
-              portfolio construction.
+              We maintain a disciplined approach to capital allocation, risk
+              management and portfolio construction.
             </p>
           </div>
 
@@ -32,11 +30,11 @@ export default function AboutSection() {
             {[
               {
                 title: "Proprietary Capital",
-                desc: "We trade exclusively with our own capital, ensuring full alignment of interests and independent decision-making.",
+                desc: "We trade solely for our own account. We have no outside investors and do not manage client money.",
               },
               {
                 title: "Global Markets",
-                desc: "Our strategies span equities, fixed income, currencies, and derivatives across major global exchanges.",
+                desc: "We trade equities, ETFs, listed options and listed commodity instruments on major global exchanges.",
               },
               {
                 title: "Risk Discipline",

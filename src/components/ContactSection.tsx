@@ -22,15 +22,17 @@ export default function ContactSection() {
                 Registered Office
               </h3>
               <p className="text-white/50 text-sm leading-relaxed">
-                Abandoned Capital LLC
+                Abandoned Capital L.L.C
                 <br />
-                PO Box 309, Ugland House
+                Registration no. 8858
                 <br />
-                South Church Street
+                c/o Intershore Consult (Cayman) Ltd
+                <br />
+                Suite 303, George Town Financial Centre
                 <br />
                 George Town, Grand Cayman
                 <br />
-                KY1-1104, Cayman Islands
+                Cayman Islands
               </p>
             </div>
 
@@ -52,17 +54,6 @@ export default function ContactSection() {
               <p className="text-white/50 text-sm">
                 <a href="tel:+13455173513" className="hover:text-gold transition-colors">
                   +1 345 517 3513
-                </a>
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-gold text-xs tracking-[0.4em] uppercase mb-3">
-                CEO Direct
-              </h3>
-              <p className="text-white/50 text-sm">
-                <a href="mailto:george@abandoned.capital" className="hover:text-gold transition-colors">
-                  george@abandoned.capital
                 </a>
               </p>
             </div>
